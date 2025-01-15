@@ -1,4 +1,4 @@
-Welcome to the ProyectoPersonal wiki!
+Bienvenido a la wiki de Multitarea!
 Wiki del Proyecto
 
 Bienvenido a la wiki oficial del proyecto [Nombre del Proyecto]. Aquí encontrarás toda la información necesaria para entender, instalar, usar y contribuir al proyecto.
