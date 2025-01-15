@@ -1,7 +1,7 @@
 # Bienvenido a la wiki de Multitarea!
 Wiki del Proyecto
 
-Bienvenido a la wiki oficial del proyecto [Nombre del Proyecto]. Aquí encontrarás toda la información necesaria para entender, instalar, usar y contribuir al proyecto.
+Bienvenido a la wiki oficial del proyecto Multitarea. Aquí encontrarás toda la información necesaria para entender, instalar, usar y contribuir al proyecto.
 Índice
 
     [Introducción](https://github.com/celeminj/ProyectoPersonal/wiki/Home/_edit#introducci%C3%B3n)
