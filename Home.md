@@ -22,7 +22,7 @@ Sigue estos pasos para instalar el proyecto en tu máquina local:
 Requisitos previos
 
     Sistema operativo compatible: [Windows, macOS, Linux]
-    Software necesario: [PHP, Node.js, MySQL, etc.]
+    Software necesario: [PHP, Visual Studio, MySQL]
 
 Pasos de instalación
 
