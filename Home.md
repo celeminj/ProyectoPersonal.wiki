@@ -4,15 +4,15 @@ Wiki del Proyecto
 Bienvenido a la wiki oficial del proyecto Multitarea. Aquí encontrarás toda la información necesaria para entender, instalar, usar y contribuir al proyecto.
 ## Índice
 
-    [Introducción](https://github.com/celeminj/ProyectoPersonal/wiki/Home/_edit#introducci%C3%B3n)
-    [Instalación](https://github.com/celeminj/ProyectoPersonal/wiki/Home/_edit#instalaci%C3%B3n)
-    [Estructura del Proyecto](https://github.com/celeminj/ProyectoPersonal/wiki/Home/_edit#estructura-del-proyecto)
-    [Guía de Uso](https://github.com/celeminj/ProyectoPersonal/wiki/Home/_edit#gu%C3%ADa-de-uso)
-    [Contribución](https://github.com/celeminj/ProyectoPersonal/wiki/Home/_edit#contribuci%C3%B3n)
-    [Preguntas Frecuentes (FAQ)](https://github.com/celeminj/ProyectoPersonal/wiki/Home/_edit#preguntas-frecuentes)
-    [Créditos](https://github.com/celeminj/ProyectoPersonal/wiki/Home/_edit#cr%C3%A9ditos)
+    [Introducción]
+    [Instalación]
+    [Estructura del Proyecto]
+    [Guía de Uso]
+    [Contribución]
+    [Preguntas Frecuentes (FAQ)]
+    [Créditos]
 
-Introducción
+## Introducción
 
 Multitarea es una herramienta diseñada para crear y gestionar proyectos.
 Este proyecto está construido con [tecnologías principales, por ejemplo, PHP, JavaScript, HTML, CSS] y tiene como objetivo [Crear y gestionar proyectos].
