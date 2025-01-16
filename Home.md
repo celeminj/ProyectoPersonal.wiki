@@ -2,7 +2,7 @@
 Wiki del Proyecto
 
 Bienvenido a la wiki oficial del proyecto Multitarea. Aquí encontrarás toda la información necesaria para entender, instalar, usar y contribuir al proyecto.
-Índice
+## Índice
 
     [Introducción](https://github.com/celeminj/ProyectoPersonal/wiki/Home/_edit#introducci%C3%B3n)
     [Instalación](https://github.com/celeminj/ProyectoPersonal/wiki/Home/_edit#instalaci%C3%B3n)
@@ -14,9 +14,9 @@ Bienvenido a la wiki oficial del proyecto Multitarea. Aquí encontrarás toda la
 
 Introducción
 
-[Nombre del Proyecto] es una herramienta diseñada para [breve descripción del propósito del proyecto].
-Este proyecto está construido con [tecnologías principales, por ejemplo, PHP, JavaScript, etc.] y tiene como objetivo [meta principal].
-Instalación
+Multitarea es una herramienta diseñada para crear y gestionar proyectos.
+Este proyecto está construido con [tecnologías principales, por ejemplo, PHP, JavaScript, HTML, CSS] y tiene como objetivo [Crear y gestionar proyectos].
+## Instalación
 
 Sigue estos pasos para instalar el proyecto en tu máquina local:
 Requisitos previos
@@ -24,33 +24,36 @@ Requisitos previos
     Sistema operativo compatible: [Windows, macOS, Linux]
     Software necesario: [PHP, Visual Studio, MySQL]
 
-Pasos de instalación
+### Pasos de instalación
 
     Clona el repositorio:
 
-git clone https://github.com/usuario/nombre-del-proyecto.git
+git clone https://github.com/celeminj/ProyectoPersonal.git
 
-Dirígete al directorio del proyecto:
+### Dirígete al directorio del proyecto:
 
 cd nombre-del-proyecto
 
-Instala las dependencias necesarias:
+### Instala las dependencias necesarias:
 
     npm install  # O el comando correspondiente para tus dependencias
 
-Estructura del Proyecto
+### Estructura del Proyecto
 
 Un vistazo a cómo está organizado el proyecto:
 
-nombre-del-proyecto/
+ProyectoPersonal/
 │
-├── src/               # Código fuente principal
-├── public/            # Archivos accesibles públicamente
-├── config/            # Configuraciones del proyecto
-├── tests/             # Pruebas automatizadas
+├── basedatos/         # Código para la base de datos sql
+├── css/               # Código css para el estilo de la web
+├── img/               # Imagenes del proyecto
+├── js/                # Código para el drag and drop
+├── php_controllers/   # Código para los controladores de php insert,update,select,delete
+├── proyectos/         # Código para cada interacción en los proyectos
+├── tareas/            # Código para cada interacción en las tareas
 └── README.md          # Documentación inicial del proyecto
 
-Guía de Uso
+### Guía de Uso
 
     Cómo iniciar el proyecto:
     Ejecuta el siguiente comando para iniciar:
@@ -61,30 +64,23 @@ Guía de Uso
     Una vez iniciado, accede al proyecto en el navegador en la URL http://localhost:puerto.
 
     Características principales:
-        Función 1: [Descripción de la funcionalidad principal]
-        Función 2: [Descripción de otra funcionalidad]
+        Función 1: [Crear y gestionar proyectos]
+        Función 2: [Añadir tareas a cada proyecto]
 
-Contribución
+### Contribución
 
-Si deseas contribuir al proyecto, sigue estas reglas y pasos:
+### Si deseas contribuir al proyecto, enviame un correo para tener Feedback:
 
-    Reglas de contribución:
-        Sigue el estilo de codificación del proyecto.
-        Escribe pruebas para cada nueva funcionalidad.
-    Proceso:
-        Haz un fork del repositorio.
-        Crea una rama para tu feature (git checkout -b feature/nueva-feature).
-        Envía un pull request con una descripción clara.
+jceleming2324@politecnics.barcelona
 
-Preguntas Frecuentes (FAQ)
+### Preguntas Frecuentes (FAQ)
 
-P: ¿Cómo puedo cambiar el puerto del servidor?
-R: Ve al archivo de configuración (config/settings.js) y modifica la clave PORT.
+P: ¿Cómo puedo cambiar la ruta del localhost?
+R: Ve al archivo de configuración (.vscode/launch.json) y modifica la clave "url".
 
 P: ¿Dónde reporto un error?
 R: Abre un issue en el repositorio de GitHub.
 Créditos
 
-    Creador: [Tu Nombre o Usuario de GitHub]
-    Colaboradores: [Lista de colaboradores principales]
-    Herramientas utilizadas: [Lista de tecnologías y herramientas]
+    Creador: [Jordi Celemín Gonzalez]
+    Herramientas utilizadas: [HTML:5,CSS,JavaScript,PHP,MYSQL]
